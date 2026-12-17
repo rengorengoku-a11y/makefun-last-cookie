@@ -49,3 +49,10 @@ winner scored 0.86, clearing the 0.70 bar; runners-up leaned on blaming the
 dog or a sibling, which read as stock excuses, while the Santa-allergy check
 is specific to the last Christmas cookie and the reveal lands in the final
 clause.
+
+## Verification
+
+Verified 2026-12-17: ran `main.py` against a clean temporary
+`MAKEFUN_OUTPUT_DIR`; `entry.txt` decoded as UTF-8, held exactly one line
+plus a trailing newline, and measured 99 characters — inside the 1–120
+character gate with no runtime errors.
